@@ -21,7 +21,7 @@ abstract contract DeployFixture is Script, Constants {
 
     ICreateX public cx = ICreateX(0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed);
 
-    address public deployer = 0x4994DacdB9C57A811aFfbF878D92E00EF2E5C4C2;
+    address public deployer = 0x2bF2e447A5e57A5eEf79C3f12Ee865B4730e3a21;
 
     // Gas Router default commands and gas limits
     uint256[] defaultCommands = [
